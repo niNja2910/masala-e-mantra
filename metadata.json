@@ -1,0 +1,6 @@
+{
+  "name": "Mantra Masala — Selling the Unsellable",
+  "description": "Brand strategy pitch and interactive investor presentation for Mantra Masala dish-specific single-cook spice pouches by Emami Agrotech Limited.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

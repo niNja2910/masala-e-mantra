@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Syne', sans-serif;
+    --font-sans: 'Plus Jakarta Sans', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: #141210;
+    color: #FAF6F0;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #141210;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-display {
+  font-family: 'Syne', sans-serif;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.pouch-3d {
+  box-shadow: inset 0 2px 6px rgba(255, 255, 255, 0.28), inset 0 -10px 20px rgba(0, 0, 0, 0.45), 0 18px 32px rgba(0, 0, 0, 0.65);
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s ease;
+}
+
+.pouch-3d:hover {
+  transform: translateY(-6px) scale(1.015);
+  box-shadow: inset 0 2px 8px rgba(255, 255, 255, 0.35), 0 24px 42px rgba(0, 0, 0, 0.8);
+}
+
+@keyframes kenBurnsSlow {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.06);
+  }
+}
+
+.anim-kb-slow {
+  animation: kenBurnsSlow 20s ease-in-out infinite alternate;
+}
+
+@keyframes spinFlywheel {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.anim-spin-slow {
+  transform-origin: 230px 200px;
+  animation: spinFlywheel 28s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-kb-slow,
+  .anim-spin-slow {
+    animation: none;
+  }
+  .pouch-3d {
+    transition: none;
+  }
+}
